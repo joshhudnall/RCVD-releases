@@ -4,6 +4,14 @@
         <title>RCVD</title>
         <item>
             <title>2026.1.0</title>
+            <pubDate>Sun, 20 Dec 2026 22:18:19 -0800</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>2026.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/joshhudnall/RCVD-releases/refs/heads/main/RCVD_2026.1.0_(6).zip" length="4974823" type="application/octet-stream" sparkle:edSignature="lKhaldn8JpPlgRlcIkKCu4MRAtqKmxx7UxA40nRU8EE5ZlDhPxQXTXaP7r2KiH6ctqT963cvWuPm5a60MjpCCA=="/>
+        </item>
+        <item>
+            <title>2026.1.0</title>
             <pubDate>Tue, 28 Apr 2026 10:00:55 -0700</pubDate>
             <sparkle:version>5</sparkle:version>
             <sparkle:shortVersionString>2026.1.0</sparkle:shortVersionString>
